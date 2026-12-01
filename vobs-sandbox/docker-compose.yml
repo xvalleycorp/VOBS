@@ -71,7 +71,7 @@ services:
     restart: unless-stopped
 
   gateway:
-    image: apache/apisix:3.19.0-debian
+    image: apache/apisix:3.20.0-debian
     depends_on: [consent, microcks, keycloak]
     environment:
       # Chạy standalone: route đọc từ gateway/apisix.yaml, không cần etcd
