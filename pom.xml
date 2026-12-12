@@ -77,7 +77,7 @@
     <!-- Khớp với bản jaxb-impl mà Prowide kéo vào lúc chạy -->
     <jakarta-xml-bind.version>4.0.5</jakarta-xml-bind.version>
     <jackson.version>2.22.4</jackson.version>
-    <postgresql.version>42.7.14</postgresql.version>
+    <postgresql.version>42.7.15</postgresql.version>
     <!-- Chưa có trên Maven Central: cài từ mã nguồn bằng scripts/install-rulestone.sh -->
     <rulestone.version>0.1.0-SNAPSHOT</rulestone.version>
     <!-- Thư viện gián tiếp qua dev.cel:cel. Guava 33.6.0 dính CVE-2026-102554; bản mới cần jspecify mới hơn bản của CEL -->
